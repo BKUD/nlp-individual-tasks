@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Анна Иванова
+TEL:+7 900 111-22-33
+EMAIL:anna@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Петров, Борис
+TEL:+7 900 444-55-66
+END:VCARD
