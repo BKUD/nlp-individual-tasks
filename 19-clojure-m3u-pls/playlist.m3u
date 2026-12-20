@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:215,Artist One - Song A
+music/song_a.mp3
+#EXTINF:187,Artist Two - Song B
+music/song_b.mp3
