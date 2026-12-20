@@ -39,8 +39,3 @@ gnatmake -q -gnat2012 -gnatW8 -gnata src/sleeping_barber.adb && ./sleeping_barbe
 
 **Средства языка.** Задачи (`task`), защищённые объекты (`protected`), `Ada.Command_Line`, `Ada.Numerics.Float_Random`, `delay`.
 
-## Видеопрезентация
-
-Видео пока не опубликовано.
-
-<!-- После записи замените строку выше на [Смотреть демонстрацию](URL). -->

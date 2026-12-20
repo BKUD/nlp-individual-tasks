@@ -18,7 +18,7 @@ procedure Sleeping_Barber is
 
       protected Shop is
          procedure Arrive (Id : Positive);
-         entry Get_Client (Id : out Natural);
+         entry Get_Cldient (Id : out Natural);
          procedure Finish;
          entry Read_Log (Line : out Unbounded_Wide_String);
          function Summary return Wide_String;
@@ -57,13 +57,13 @@ procedure Sleeping_Barber is
          end Arrive;
 
          --  Пока кресло свободно, парикмахер спит без опроса очереди.
-         entry Get_Client (Id : out Natural) when Chair /= 0 or Closed is
+         entry Get_Cldient (Id : out Natural) when Chair /= 0 or Closed is
          begin
             Id := Chair;
             if Id /= 0 then
                Record_Event ("Парикмахер стрижёт клиента" & Img (Id));
             end if;
-         end Get_Client;
+         end Get_Cldient;
 
          procedure Finish is
          begin
@@ -109,7 +109,7 @@ procedure Sleeping_Barber is
          Id : Natural;
       begin
          loop
-            Shop.Get_Client (Id);
+            Shop.Get_Cldient (Id);
             exit when Id = 0;
             delay Haircut;
             Shop.Finish;

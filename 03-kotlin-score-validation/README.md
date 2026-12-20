@@ -52,8 +52,4 @@ java -jar scores.jar 4 85 90 105 76 100 0 42 98
 
 **Средства языка.** `kotlin.concurrent.thread`, `java.util.concurrent.atomic.AtomicBoolean`.
 
-## Видеопрезентация
 
-Видео пока не опубликовано.
-
-<!-- После записи замените строку выше на [Смотреть демонстрацию](URL). -->
